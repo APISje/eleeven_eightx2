@@ -4,6 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>GABUNG KE GRUP KAMI SEKARANG — eleeven_eightx</title>
+
+  <!-- Open Graph Meta Tags (Untuk Preview Gambar di WA / Telegram / Sosmed) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="GABUNG KE GRUP KAMI SEKARANG — eleeven_eightx" />
+  <meta property="og:description" content="POST FOTO GRATIS LANGSUNG GASKEN BRAY. Klik untuk masuk grup WA resmi eleeven_eightx." />
+  <meta property="og:image" content="https://eleeveneightx.vercel.app/banner.jpg" />
+  <meta property="og:url" content="https://eleeveneightx.vercel.app/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://eleeveneightx.vercel.app/banner.jpg" />
+
   <style>
     *, *::before, *::after {
       box-sizing: border-box;
@@ -34,13 +44,28 @@
       margin-bottom: 24px;
     }
 
-    .brand-tag {
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
       font-size: 12px;
       font-weight: 700;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: #6b7280;
+      text-decoration: none;
       margin-bottom: 10px;
+      transition: color 0.2s;
+    }
+
+    .brand-link:hover {
+      color: #111111;
+    }
+
+    .ig-icon {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
     }
 
     .site-title {
@@ -138,6 +163,18 @@
       background-color: #27272a;
     }
 
+    .btn-ig {
+      margin-top: 10px;
+      background-color: #fafafa;
+      color: #111111;
+      border-color: #d4d4d8;
+    }
+
+    .btn-ig:hover {
+      background-color: #f4f4f5;
+      border-color: #111111;
+    }
+
     .divider {
       height: 1px;
       background-color: #f0f0f0;
@@ -197,7 +234,19 @@
 <body>
   <div class="container">
     <header class="site-header">
-      <div class="brand-tag">eleeven_eightx</div>
+      <a
+        href="https://instagram.com/eleeven_eightx"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="brand-link"
+      >
+        <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+        <span>eleeven_eightx</span>
+      </a>
       <h1 class="site-title">GABUNG KE GRUP KAMI SEKARANG</h1>
       <div class="status-badge">
         <span class="status-dot"></span>
@@ -218,6 +267,20 @@
         class="btn btn-wa"
       >
         Masuk Grup WhatsApp Sekarang
+      </a>
+
+      <a
+        href="https://instagram.com/eleeven_eightx"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-ig"
+      >
+        <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+        <span>Follow Instagram @eleeven_eightx</span>
       </a>
 
       <div class="divider"></div>
